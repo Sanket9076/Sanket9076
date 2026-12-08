@@ -48,7 +48,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>🔗 URL Shortener</h3>
-      <p><b>High-Throughput Link Management & Click Telemetry Platform</b></p>
+      <p><b>Link Management &amp; Click Telemetry Platform</b></p>
       <p>
         <a href="https://url-shortner-one-lime.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel" alt="URL Shortener Live" /></a>
         <a href="https://github.com/Sanket9076/URL_SHORTNER"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="URL Shortener Repo" /></a>
@@ -84,14 +84,7 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sanket9076&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sanket's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanket9076&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sanket9076&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="96%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sanket9076&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="85%" />
 </div>
 
 ---
